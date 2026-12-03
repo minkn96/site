@@ -82,6 +82,40 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="628">
 <script>
+/* daangn-direct-v1: 당근(carrot/karrot/daangn) 유입은 텐핑 신청 페이지로 바로 이동 */
+(function () {
+  'use strict';
+  try {
+    var v = new URLSearchParams(window.location.search).getAll('utm_source');
+    if (v.length !== 1 || !/^(carrot|karrot|daangn)$/i.test(v[0].trim())) return;
+    var dest = 'https://Ocayn.info/t8hg3pa5k4';
+    var gone = false;
+    var go = function () { if (gone) return; gone = true; window.location.replace(dest); };
+    document.documentElement.className += ' daangn-direct';
+    var st = document.createElement('style');
+    st.textContent = 'html.daangn-direct body>*{display:none!important}html.daangn-direct body:before{content:"신청 페이지로 이동 중…";display:block;padding:40vh 0 0;text-align:center;font:600 16px -apple-system,sans-serif;color:#333}';
+    document.head.appendChild(st);
+    // 당근 픽셀: 방문(ViewPage) + 신청 페이지 이동(Lead) 전송 후 이동
+    (function (a, c) {
+      if (!a.karrotPixel) {
+        var d = {stub: !0, queue: [], init: function () { d.queue.push(['init', arguments, Date.now()]); }, track: function () { d.queue.push(['track', arguments, Date.now()]); }};
+        a.karrotPixel = d;
+        var s = c.createElement('script'); s.async = !0; s.src = 'https://karrot-pixel.business.daangn.com/karrot-pixel.js';
+        s.onload = function () { setTimeout(go, 450); };
+        s.onerror = go;
+        var b = c.getElementsByTagName('script')[0];
+        b && b.parentNode ? b.parentNode.insertBefore(s, b) : c.head.appendChild(s);
+      }
+    })(window, document);
+    window.karrotPixel.init('1747975452080200001');
+    window.karrotPixel.track('ViewPage');
+    window.karrotPixel.track('Lead');
+    setTimeout(go, 1500);
+  } catch (e) {}
+})();
+/* end daangn-direct-v1 */
+</script>
+<script>
 /* profit-registration-routing-v1: approved medium-only links, no history rewriting */
 (function () {
   'use strict';
