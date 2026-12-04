@@ -324,18 +324,32 @@
     <!-- 신청폼 앵커 -->
     <span id="apply-anchor"></span>
 
-    <!-- Tenping 폼 -->
-    <tenping class="adsbytenping" style="width:100%; margin:0 auto; display:block;"
-      tenping-ad-type="CInmlFSNPJoo9rBMK%2brlTg%3d%3d"
-      tenping-ad-client="bMCak6oFZXAMeS0Ed1JBbmPYyFKadysuzNA%2fwwgyA50OoxZL1SUZ3jqIb0PvbgZs"
-      tenping-ad-campaign="2025082211040001"
-      tenping-ad-distributionAddID="2026021622380001"
-      tenping-ad-contain_image="false"
-      tenping-ad-contain_logo="false"
-      tenping-ad-contain_Plugin="false"
-      tenping-ad-contain_TpCall="false"
-      tenping-ad-theme="white">
-    </tenping>
+    <!-- Tenping 폼 (캠페인 2026070912190001 / utm_source로 당근·메타 입력폼 분기) -->
+    <script>
+      (function () {
+        var src = (new URLSearchParams(location.search).get('utm_source') || '').toLowerCase();
+        var isCarrot = /carrot|karrot|daangn|당근/.test(src);
+        // 당근 입력폼: 2026071500260013 / 메타 입력폼: 2026071900390004 (utm 없으면 메타)
+        var distId = isCarrot ? '2026071500260013' : '2026071900390004';
+        var t = document.createElement('tenping');
+        t.className = 'adsbytenping';
+        t.setAttribute('style', 'width:100%; margin:0 auto; display:block;');
+        var attrs = {
+          'tenping-ad-type': 'CInmlFSNPJoo9rBMK%2brlTg%3d%3d',
+          'tenping-ad-client': 'bMCak6oFZXAMeS0Ed1JBbmPYyFKadysuzNA%2fwwgyA50OoxZL1SUZ3jqIb0PvbgZs',
+          'tenping-ad-campaign': '2026070912190001',
+          'tenping-ad-distributionAddID': distId,
+          'tenping-ad-contain_image': 'false',
+          'tenping-ad-contain_logo': 'false',
+          'tenping-ad-contain_Plugin': 'false',
+          'tenping-ad-contain_TpCall': 'false',
+          'tenping-ad-theme': 'white',
+          'tenping-ad-contain_privacy': 'false'
+        };
+        for (var k in attrs) t.setAttribute(k, attrs[k]);
+        document.currentScript.parentNode.insertBefore(t, document.currentScript);
+      })();
+    </script>
     <script async src="//ads.tenping.kr/scripts/adsbytenping.min.js"></script>
 
     <!-- 최근 등록 현황 테이블 -->
