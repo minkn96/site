@@ -243,6 +243,18 @@
     @keyframes rowflash { 0% { background:#fff9db; } 100% { background: transparent; } }
     /* ▲▲ 마감 임박 바 & 등록 테이블 ▲▲ */
 
+    /* ▼▼ 당근 유입 전용: 서울 오디션 표기 ▼▼ */
+    .carrot-only { display: none !important; }
+    html.is-carrot .carrot-only { display: block !important; }
+    html.is-carrot span.carrot-only { display: inline !important; }
+    html.is-carrot .non-carrot { display: none !important; }
+    .seoul-strip { background: var(--brand-yellow); color: #0b1a3a; text-align: center; font-weight: 800; font-size: 15px; padding: 10px 14px; letter-spacing: -.2px; }
+    .seoul-strip small { display: block; font-weight: 600; font-size: 12px; opacity: .75; margin-top: 2px; }
+    .seoul-notice { margin: 14px 14px 4px; padding: 14px 16px; border: 2px solid #0b1a3a; border-radius: 12px; background: #fffbea; color: #0b1a3a; }
+    .seoul-notice__title { font-weight: 800; font-size: 16px; margin-bottom: 6px; }
+    .seoul-notice ul { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6; }
+    /* ▲▲ 당근 유입 전용: 서울 오디션 표기 ▲▲ */
+
     /* ▼▼ 푸터 스타일 ▼▼ */
     .footer {
       margin-top: 40px; padding: 24px 14px 32px;
@@ -257,6 +269,14 @@
     }
     /* ▲▲ 푸터 스타일 ▲▲ */
   </style>
+
+  <!-- 당근 유입(utm_source=carrot 등) 판별: 서울 오디션 표기용 -->
+  <script>
+    (function () {
+      var src = (new URLSearchParams(location.search).get('utm_source') || '').toLowerCase();
+      if (/carrot|karrot|daangn|당근/.test(src)) document.documentElement.classList.add('is-carrot');
+    })();
+  </script>
 
   <!-- 텐핑 제출완료 콜백 -->
   <script>
@@ -295,6 +315,12 @@
       <div class="urgency-progress" aria-hidden="true"><span id="urgency-fill" style="width:70%"></span></div>
     </div>
 
+    <!-- 당근 전용: 서울 오디션 상단 띠 -->
+    <div class="seoul-strip carrot-only">
+      서울 오디션 · 4~13세 키즈모델 모집
+      <small>온라인 접수 후 서울에서 개별 오디션 진행</small>
+    </div>
+
     <!-- ▼▼ 배경 이미지 + 슬라이더 오버레이 ▼▼ -->
     <div class="hero-wrap">
       <!-- 배경 이미지 -->
@@ -323,6 +349,16 @@
 
     <!-- 신청폼 앵커 -->
     <span id="apply-anchor"></span>
+
+    <!-- 당근 전용: 서울 오디션 안내 -->
+    <div class="seoul-notice carrot-only" role="note">
+      <div class="seoul-notice__title">서울 오디션 안내</div>
+      <ul>
+        <li>오디션은 <strong>서울</strong>에서 진행돼요.</li>
+        <li>온라인 접수 후 개별 연락을 통해 오디션 일정을 안내드려요.</li>
+        <li>보호자가 직접 신청해 주세요.</li>
+      </ul>
+    </div>
 
     <!-- Tenping 폼 (캠페인 2026070912190001 / utm_source로 당근·메타 입력폼 분기) -->
     <script>
@@ -376,7 +412,7 @@
 
   <!-- 하단 플로팅바 -->
   <div class="floating-cta" role="region" aria-label="빠른 신청 호출영역">
-    <div class="floating-cta__title">유아용품 협찬모델</div>
+    <div class="floating-cta__title"><span class="non-carrot">유아용품 협찬모델</span><span class="carrot-only">서울 오디션 키즈모델</span></div>
     <button id="go-apply" class="floating-cta__btn" aria-label="신청 폼으로 이동">신청하기</button>
   </div>
 
