@@ -44,21 +44,21 @@
   <style>
     *{margin:0;padding:0;box-sizing:border-box}
     html{scroll-behavior:smooth}
-    body{font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;background:#F3F9EC;color:#2A211A;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
-    .wrap{max-width:430px;margin:0 auto;background:#F3F9EC;min-height:100vh}
-    @media (min-width:431px){body{background:#e8eee2}.wrap{box-shadow:0 0 30px rgba(0,0,0,.08)}}
+    body{font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;background:#D6F1BC;color:#3A2A1E;padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+    .wrap{max-width:430px;margin:0 auto;background:#D6F1BC;min-height:100vh}
+    @media (min-width:431px){body{background:#eef3ea}.wrap{box-shadow:0 0 30px rgba(0,0,0,.1)}}
     .landing-image{display:block;width:100%;height:auto}
-    .cta-wrap{padding:4px 20px 36px;text-align:center}
-    .cta-button{display:block;width:100%;padding:19px 16px;border-radius:999px;background:#1E9A3E;color:#fff;font-size:18px;font-weight:800;letter-spacing:-.02em;text-decoration:none;box-shadow:0 8px 20px rgba(30,154,62,.25)}
-    .cta-button:active{transform:translateY(1px)}
-    .cta-sub{margin-top:10px;font-size:13px;line-height:1.5;color:#7A736C}
-    .footer{padding:28px 20px 36px;border-top:1px solid #DCE8D0;text-align:center;font-size:12px;line-height:1.7;color:#7A736C}
-    .footer strong{color:#4B433C}
-    .floating-cta{position:fixed;left:50%;bottom:0;transform:translate(-50%,110%);width:100%;max-width:430px;z-index:1000;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.96);border-top:1px solid #DCE8D0;display:flex;align-items:center;gap:12px;transition:transform .25s ease;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+    .hero-link{display:block}
+    .cta-wrap{padding:6px 22px 40px;text-align:center}
+    .cta-wrap.mint{background:#D6F1BC}.cta-wrap.cream{background:#FFF7DC}.cta-wrap.white{background:#fff}
+    .cta-button{display:block;width:100%;padding:20px 16px;border-radius:999px;background:#3A2A1E;color:#fff;font-size:19px;font-weight:800;letter-spacing:-.02em;text-decoration:none;box-shadow:0 6px 0 rgba(0,0,0,.12)}
+    .cta-button:active{transform:translateY(2px);box-shadow:0 3px 0 rgba(0,0,0,.12)}
+    .footer{padding:18px 20px 26px;background:#D6F1BC;text-align:center;font-size:11px;color:#6f7a66}
+    .floating-cta{position:fixed;left:50%;bottom:0;transform:translate(-50%,110%);width:100%;max-width:430px;z-index:1000;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:#029840;display:flex;align-items:center;gap:10px;transition:transform .25s ease;box-shadow:0 -6px 18px rgba(0,0,0,.12)}
     .floating-cta.show{transform:translate(-50%,0)}
-    .floating-cta__text{flex:1;font-size:14px;font-weight:700;line-height:1.35;color:#2A211A}
-    .floating-cta__text small{display:block;font-size:12px;font-weight:500;color:#7A736C}
-    .floating-button{flex:0 0 auto;padding:14px 20px;border-radius:999px;background:#1E9A3E;color:#fff;font-size:16px;font-weight:800;text-decoration:none}
+    .floating-cta__text{flex:1;color:#fff;font-size:15px;font-weight:800;line-height:1.3;letter-spacing:-.02em}
+    .floating-cta__text b{color:#FFE14D}
+    .floating-button{flex:0 0 auto;padding:13px 18px;border-radius:999px;background:#3A2A1E;color:#fff;font-size:15px;font-weight:800;text-decoration:none}
   </style>
 
   <script>
@@ -100,37 +100,20 @@
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KN95GTT2" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <div class="wrap">
-    <img src="mbest3_1.png" alt="중등인강 1위 엠베스트, 전 강좌 7일 무료체험. 카드 등록 없이 신청, 태블릿 배송·회수 무료, 7일 써보고 결제는 직접 결정" class="landing-image" id="hero">
-
-    <div class="cta-wrap">
-      <a class="cta-button mid-cta-btn" data-profit-registration href="https://Ocayn.info/t73gvdchji">엠베스트 공식 페이지에서 무료체험 신청</a>
-      <p class="cta-sub">이름·자녀 학년 입력과 휴대폰 인증으로 신청 · 카드 등록 없음</p>
-    </div>
-
-    <img src="mbest3_2.png" alt="자주 묻는 질문: 7일 후 자동결제 없음, 해피콜 1회와 체험 중 학습 안내, 프라임탭 택배 배송과 방문 회수 무료, PC로도 수강 가능" class="landing-image">
-
-    <div class="cta-wrap">
-      <a class="cta-button mid-cta-btn" data-profit-registration href="https://Ocayn.info/t73gvdchji">엠베스트 공식 페이지에서 무료체험 신청</a>
-      <p class="cta-sub">신청 정보는 엠베스트(메가스터디교육) 공식 신청 페이지에서 직접 입력해요</p>
-    </div>
-
-    <img src="mbest3_3.png" alt="학원과 인강 중 어떤 아이에게 맞는지, 체험 후 프라임 종합반 가격(월 119,000원~149,000원)" class="landing-image">
-
-    <div class="cta-wrap">
-      <a class="cta-button mid-cta-btn" data-profit-registration href="https://Ocayn.info/t73gvdchji">7일 써보고 결정하기</a>
-      <p class="cta-sub">예비 중1~중3 학부모 대상 · 무료체험은 한 번만 가능해요</p>
-    </div>
-
-    <footer class="footer">
-      <div>이 페이지는 엠베스트 7일 무료체험을 안내하는 <strong>제휴 광고 페이지</strong>예요.</div>
-      <div>이 페이지에서는 개인정보를 받지 않으며, 신청은 엠베스트(메가스터디교육) 공식 신청 페이지(mbest.co.kr)에서 진행돼요.</div>
-      <div style="margin-top:10px">광고 운영 (주)편리한세상 · 사업자번호 722-26-01851</div>
-    </footer>
+    <a class="hero-link mid-cta-btn" data-profit-registration href="https://Ocayn.info/t73gvdchji"><img src="mbest4_hero.jpg" alt="중등인강 1위 엠베스트 0원 무료체험" class="landing-image mid-cta-btn" id="hero"></a>
+    <img src="m4_a.png" alt="겨울방학, 중학교 공부 미리 시작하세요. 예비 중1~중3이라면 7일 동안 엠베스트 전 강좌를 0원으로" class="landing-image">
+    <div class="cta-wrap mint"><a class="cta-button mid-cta-btn" data-profit-registration href="https://Ocayn.info/t73gvdchji">7일 무료체험 신청하기 &gt;</a></div>
+    <img src="m4_b.png" alt="결과로 증명하는 중등인강 1위" class="landing-image">
+    <img src="m4_c.png" alt="7일 무료체험 혜택: 중등 전 강좌 자유 수강, 1:1 맞춤 학습 관리, 프라임탭" class="landing-image">
+    <div class="cta-wrap cream"><a class="cta-button mid-cta-btn" data-profit-registration href="https://Ocayn.info/t73gvdchji">7일 무료체험 신청하기 &gt;</a></div>
+    <img src="m4_d.png" alt="카드 등록 없이 신청, 7일 써보고 결정, 배송·회수 모두 0원" class="landing-image">
+    <div class="cta-wrap mint"><a class="cta-button mid-cta-btn" data-profit-registration href="https://Ocayn.info/t73gvdchji">지금 0원으로 시작하기 &gt;</a></div>
+    <footer class="footer">광고 · (주)편리한세상 722-26-01851</footer>
   </div>
 
   <div class="floating-cta" id="floating-cta" role="region" aria-label="무료체험 신청">
-    <div class="floating-cta__text">엠베스트 전 강좌 7일 무료체험<small>카드 등록 없이 신청 · 배송·회수 무료</small></div>
-    <a class="floating-button floating-cta-btn" data-profit-registration href="https://Ocayn.info/t73gvdchji">신청하기</a>
+    <div class="floating-cta__text">중등인강 1위 엠베스트<br><b>전 강좌 7일 무료체험</b></div>
+    <a class="floating-button floating-cta-btn" data-profit-registration href="https://Ocayn.info/t73gvdchji">신청하기 &gt;</a>
   </div>
 
   <script>
