@@ -29,13 +29,13 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="dark">
+  <meta name="color-scheme" content="light">
   <title>중등인강 1위 엠베스트 · 전 강좌 7일 무료체험</title>
 
   <!-- Open Graph -->
   <meta property="og:title" content="중등인강 1위 엠베스트, 전 강좌 7일 무료체험">
-  <meta property="og:description" content="예비 중1~중3 학부모님, 학원 하나 더 보내기 전에 일주일 먼저 들어보세요.">
-  <meta property="og:image" content="https://minkn96.github.io/site/mbest2_s.png">
+  <meta property="og:description" content="카드 등록 없이 신청, 태블릿 배송·회수 무료. 예비 중1~중3 학부모님, 일주일 먼저 들어보세요.">
+  <meta property="og:image" content="https://minkn96.github.io/site/mbest2_og.jpg">
   <meta property="og:url" content="https://minkn96.github.io/site/mbest2.html">
   <meta property="og:type" content="website">
   <meta property="og:image:width" content="1200">
@@ -44,23 +44,21 @@
   <style>
     *{margin:0;padding:0;box-sizing:border-box}
     html{scroll-behavior:smooth}
-    body{font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;background:#000;color:#fff;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
-    .wrap{max-width:430px;margin:0 auto;background:#000;min-height:100vh}
-    @media (min-width:431px){body{background:#111}.wrap{box-shadow:0 0 30px rgba(0,0,0,.6)}}
+    body{font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;background:#F3F9EC;color:#2A211A;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+    .wrap{max-width:430px;margin:0 auto;background:#F3F9EC;min-height:100vh}
+    @media (min-width:431px){body{background:#e8eee2}.wrap{box-shadow:0 0 30px rgba(0,0,0,.08)}}
     .landing-image{display:block;width:100%;height:auto}
-    .cta-wrap{padding:8px 20px 36px;text-align:center}
-    .cta-button{display:block;width:100%;padding:19px 16px;border-radius:999px;background:#FFD84A;color:#1E1400;font-size:19px;font-weight:800;letter-spacing:-.02em;text-decoration:none;box-shadow:0 8px 22px rgba(255,216,74,.22)}
+    .cta-wrap{padding:4px 20px 36px;text-align:center}
+    .cta-button{display:block;width:100%;padding:19px 16px;border-radius:999px;background:#1E9A3E;color:#fff;font-size:18px;font-weight:800;letter-spacing:-.02em;text-decoration:none;box-shadow:0 8px 20px rgba(30,154,62,.25)}
     .cta-button:active{transform:translateY(1px)}
-    .cta-sub{margin-top:12px;font-size:13px;color:#8a8a8a}
-    .countdown-bar{position:sticky;top:0;z-index:999;padding:11px 16px;background:#FFD84A;color:#1E1400;text-align:center;font-size:14px;font-weight:800;letter-spacing:-.01em}
-    .countdown-bar b{font-variant-numeric:tabular-nums;display:inline-block;min-width:68px;margin-left:4px;padding:2px 8px;border-radius:6px;background:#1E1400;color:#FFD84A}
-    .footer{padding:28px 20px 36px;border-top:1px solid #1f1f1f;text-align:center;font-size:12px;line-height:1.6;color:#6b6b6b}
-    .footer .company{color:#9a9a9a;font-weight:600}
-    .floating-cta{position:fixed;left:50%;bottom:0;transform:translate(-50%,110%);width:100%;max-width:430px;z-index:1000;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));background:rgba(0,0,0,.92);border-top:1px solid #222;display:flex;align-items:center;gap:12px;transition:transform .25s ease;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+    .cta-sub{margin-top:10px;font-size:13px;line-height:1.5;color:#7A736C}
+    .footer{padding:28px 20px 36px;border-top:1px solid #DCE8D0;text-align:center;font-size:12px;line-height:1.7;color:#7A736C}
+    .footer strong{color:#4B433C}
+    .floating-cta{position:fixed;left:50%;bottom:0;transform:translate(-50%,110%);width:100%;max-width:430px;z-index:1000;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.96);border-top:1px solid #DCE8D0;display:flex;align-items:center;gap:12px;transition:transform .25s ease;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
     .floating-cta.show{transform:translate(-50%,0)}
-    .floating-cta__text{flex:1;font-size:14px;font-weight:700;line-height:1.35}
-    .floating-cta__text small{display:block;font-size:12px;font-weight:500;color:#8a8a8a}
-    .floating-button{flex:0 0 auto;padding:14px 20px;border-radius:999px;background:#FFD84A;color:#1E1400;font-size:16px;font-weight:800;text-decoration:none}
+    .floating-cta__text{flex:1;font-size:14px;font-weight:700;line-height:1.35;color:#2A211A}
+    .floating-cta__text small{display:block;font-size:12px;font-weight:500;color:#7A736C}
+    .floating-button{flex:0 0 auto;padding:14px 20px;border-radius:999px;background:#1E9A3E;color:#fff;font-size:16px;font-weight:800;text-decoration:none}
   </style>
 
   <script>
@@ -102,30 +100,36 @@
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KN95GTT2" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <div class="wrap">
-    <div class="countdown-bar" role="status" aria-live="off">오늘 신청 접수 마감까지 <b id="countdown">00:00:00</b></div>
-    <img src="mbest2_1.png" alt="중등인강 1위 엠베스트, 전 강좌 7일 무료체험" class="landing-image" id="hero">
+    <img src="mbest3_1.png" alt="중등인강 1위 엠베스트, 전 강좌 7일 무료체험. 카드 등록 없이 신청, 태블릿 배송·회수 무료, 7일 써보고 결제는 직접 결정" class="landing-image" id="hero">
 
     <div class="cta-wrap">
-      <a class="cta-button mid-cta-btn" data-profit-registration href="https://Ocayn.info/t73gvdchji">7일 무료체험 신청하기</a>
-      <p class="cta-sub">신청 1분 · 7일 동안 들어보고 결정하세요</p>
+      <a class="cta-button mid-cta-btn" data-profit-registration href="https://Ocayn.info/t73gvdchji">엠베스트 공식 페이지에서 무료체험 신청</a>
+      <p class="cta-sub">이름·자녀 학년 입력과 휴대폰 인증으로 신청 · 카드 등록 없음</p>
     </div>
 
-    <img src="mbest2_2.png?v=2" alt="7일 무료체험 혜택: 중등 전 강좌 무료 수강, 1:1 맞춤 학습 관리. 신청 대상: 예비 중1~중3 학부모" class="landing-image">
+    <img src="mbest3_2.png" alt="자주 묻는 질문: 7일 후 자동결제 없음, 해피콜 1회와 체험 중 학습 안내, 프라임탭 택배 배송과 방문 회수 무료, PC로도 수강 가능" class="landing-image">
 
     <div class="cta-wrap">
-      <a class="cta-button mid-cta-btn" data-profit-registration href="https://Ocayn.info/t73gvdchji">7일 무료체험 신청하기</a>
-      <p class="cta-sub">예비 중1~중3 학부모 대상 · 무료체험은 한 번만 가능</p>
+      <a class="cta-button mid-cta-btn" data-profit-registration href="https://Ocayn.info/t73gvdchji">엠베스트 공식 페이지에서 무료체험 신청</a>
+      <p class="cta-sub">신청 정보는 엠베스트(메가스터디교육) 공식 신청 페이지에서 직접 입력해요</p>
+    </div>
+
+    <img src="mbest3_3.png" alt="학원과 인강 중 어떤 아이에게 맞는지, 체험 후 프라임 종합반 가격(월 119,000원~149,000원)" class="landing-image">
+
+    <div class="cta-wrap">
+      <a class="cta-button mid-cta-btn" data-profit-registration href="https://Ocayn.info/t73gvdchji">7일 써보고 결정하기</a>
+      <p class="cta-sub">예비 중1~중3 학부모 대상 · 무료체험은 한 번만 가능해요</p>
     </div>
 
     <footer class="footer">
-      <div>이 페이지는 광고를 포함하고 있으며, 신청 시 엠베스트(메가스터디교육) 신청 페이지로 이동합니다.</div>
-      <div style="margin-top:10px" class="company">광고대행사 : (주)편리한세상</div>
-      <div>사업자번호 : 722-26-01851</div>
+      <div>이 페이지는 엠베스트 7일 무료체험을 안내하는 <strong>제휴 광고 페이지</strong>예요.</div>
+      <div>이 페이지에서는 개인정보를 받지 않으며, 신청은 엠베스트(메가스터디교육) 공식 신청 페이지(mbest.co.kr)에서 진행돼요.</div>
+      <div style="margin-top:10px">광고 운영 (주)편리한세상 · 사업자번호 722-26-01851</div>
     </footer>
   </div>
 
   <div class="floating-cta" id="floating-cta" role="region" aria-label="무료체험 신청">
-    <div class="floating-cta__text">엠베스트 전 강좌 7일 무료체험<small>예비 중1~중3 학부모 대상</small></div>
+    <div class="floating-cta__text">엠베스트 전 강좌 7일 무료체험<small>카드 등록 없이 신청 · 배송·회수 무료</small></div>
     <a class="floating-button floating-cta-btn" data-profit-registration href="https://Ocayn.info/t73gvdchji">신청하기</a>
   </div>
 
@@ -134,14 +138,6 @@
       var bar=document.getElementById('floating-cta'), hero=document.getElementById('hero');
       function onScroll(){ var y=hero?hero.getBoundingClientRect().bottom:0; bar.classList.toggle('show', y<window.innerHeight*0.6); }
       window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
-      var cd=document.getElementById('countdown');
-      function tick(){
-        var now=new Date(); var kst=new Date(now.getTime()+(now.getTimezoneOffset()+540)*60000);
-        var left=Math.max(0,(24*3600)-(kst.getHours()*3600+kst.getMinutes()*60+kst.getSeconds()));
-        var h=Math.floor(left/3600), m=Math.floor(left%3600/60), sec=left%60;
-        if(cd) cd.textContent=[h,m,sec].map(function(n){return String(n).padStart(2,'0');}).join(':');
-      }
-      tick(); setInterval(tick,1000);
       document.querySelectorAll('[data-profit-registration]').forEach(function(a){
         a.addEventListener('click', function(){ if (typeof window.conversionCallback==='function'){ try{ window.conversionCallback(); }catch(e){} } });
       });
