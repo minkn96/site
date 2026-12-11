@@ -24,7 +24,7 @@
 <!-- 텐핑 제출완료 콜백 -->
 <script>
 function conversionCallback(){
-  try{var _src=(new URLSearchParams(location.search).get('utm_source')||'(none)');window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'kids_magazine_cta',lead_source:_src,form_variant:document.documentElement.classList.contains('is-carrot')?'carrot':'meta',landing_variant:'B'});}catch(e){}
+  try{var _src=(new URLSearchParams(location.search).get('utm_source')||'(none)');window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'kids_magazine_cta',lead_source:_src,form_variant:document.documentElement.classList.contains('is-carrot')?'carrot':(/naver/i.test(_src)?'naver':'meta'),landing_variant:'B'});}catch(e){}
   if(typeof fbq==='function'){
     fbq('track','Lead',{content_category:'kidsmodel',content_name:'kids_magazine_b',source:'tenping_form',page:'landing_b'});
     fbq('trackCustom','kids_cta',{content_category:'kidsmodel',content_name:'kids_magazine_b',source:'tenping_form',page:'landing_b'});
@@ -333,8 +333,9 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--pink);outline-offs
         (function(){
           var src=(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase();
           var isCarrot=/carrot|karrot|daangn|당근/.test(src);
-          // 당근 입력폼: 2026071500260013 / 메타 입력폼: 2026071900390004 (utm 없으면 메타)
-          var distId=isCarrot?'2026071500260013':'2026071900390004';
+          var isNaver=/naver|네이버/.test(src);
+          // 당근 입력폼: 2026071500260013 / 네이버 입력폼: 2026121203120008 / 메타 입력폼: 2026071900390004 (utm 없으면 메타)
+          var distId=isCarrot?'2026071500260013':(isNaver?'2026121203120008':'2026071900390004');
           var t=document.createElement('tenping');
           t.className='adsbytenping';
           t.setAttribute('style','width:100%; margin:0 auto; display:block;');
