@@ -18,7 +18,7 @@
 <!-- MS Clarity -->
 <script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","st7wj6aj7b");</script>
 
-<!-- 당근 유입(utm_source=carrot 등) 판별: '서울 오디션' 표기 + 당근 입력폼 -->
+<!-- 당근 유입(utm_source=carrot 등) 판별: 당근 입력폼 -->
 <script>(function(){var s=(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase();if(/carrot|karrot|daangn|당근/.test(s))document.documentElement.classList.add('is-carrot');})();</script>
 
 <!-- 텐핑 제출완료 콜백 -->
@@ -261,7 +261,6 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--pink);outline-offs
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KN95GTT2" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
-<div class="seoul-strip" role="note">서울 오디션 · 4~13세 키즈모델 모집</div>
 <header class="shell">
   <nav class="nav"><a class="brand" href="#top" aria-label="키즈 매거진 모델 모집 안내 처음으로"><i aria-hidden="true"></i>KIDS MAGAZINE</a><span class="nav-label">4~13세 키즈모델 모집</span></nav>
 </header>
@@ -270,7 +269,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--pink);outline-offs
 <section class="hero b shell">
   <div class="hero-grid">
     <div>
-      <p class="eyebrow">보나몽 · 키라키즈 키즈 매거진 모델 모집<span class="carrot-only"> · 서울 오디션</span></p>
+      <p class="eyebrow">보나몽 · 키라키즈 키즈 매거진 모델 모집</p>
       <h1>경험 없어도 괜찮아요.<br>우리 아이,<br><mark>키즈 브랜드 모델</mark> 도전</h1>
       <p class="hero-sub">4~13세라면 지원할 수 있어요.</p>
       <p class="hero-copy">어린이 패션 매거진 〈보나몽〉·〈키라키즈〉 키즈모델 모집. 선발되면 매거진 화보 촬영과 함께 <strong>유아·키즈 브랜드 협찬 모델</strong> 기회까지 이어질 수 있어요.</p>
@@ -322,7 +321,6 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--pink);outline-offs
           <li>성별·경험 무관</li>
           <li>보호자 연락처로 보호자가 직접 신청</li>
         </ul>
-        <div class="seoul-notice" role="note">서울 오디션으로 진행돼요.</div>
       </div>
       <div class="form-card">
         <p class="form-title">키즈모델 오디션 참가 신청</p>
@@ -383,7 +381,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--pink);outline-offs
     <ol class="flow-list">
       <li><b>온라인 신청</b><span>자녀 이름·보호자 연락처·성별·출생연도만 입력하면 1분이면 끝나요.</span></li>
       <li><b>상담 전화</b><span>접수 후 상담 전화로 오디션 일정을 안내해드려요.</span></li>
-      <li><b>개별 오디션</b><span>안내받은 일정에 개별 오디션이 진행돼요.<span class="carrot-only"> 오디션은 서울에서 진행돼요.</span></span></li>
+      <li><b>개별 오디션</b><span>안내받은 일정에 개별 오디션이 진행돼요.</span></li>
     </ol>
   </div>
 </section>
@@ -457,7 +455,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--pink);outline-offs
         return;
       }
       res.className='check-result show';
-      res.innerHTML='<h3>'+y+'년생, 지원할 수 있어요!</h3><p>경험이 없어도 괜찮아요. 아래에서 1분이면 신청이 끝나요.'+(isCarrot?' 오디션은 서울에서 진행돼요.':'')+'</p><a class="button js-go" href="#apply">'+y+'년생 우리 아이 신청하기</a>';
+      res.innerHTML='<h3>'+y+'년생, 지원할 수 있어요!</h3><p>경험이 없어도 괜찮아요. 아래에서 1분이면 신청이 끝나요.'+'</p><a class="button js-go" href="#apply">'+y+'년생 우리 아이 신청하기</a>';
       res.querySelector('.js-go').addEventListener('click',function(e){e.preventDefault();go(formCard);dl({event:'kids_b_apply_click',from:'check'});});
       dl({event:'kids_b_check',check_year:y,eligible:true});
       if(typeof fbq==='function')fbq('trackCustom','kids_check',{content_name:'kids_magazine_b',year:y});
